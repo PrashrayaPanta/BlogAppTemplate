@@ -1,0 +1,1 @@
+This is BlogApp Template having Home page, Category Page(List of all Blog associated tyo that Catgeory) , Post Details Page (Left part gonna contain Carousel image with thumbnail image and right part contain the text with description)
